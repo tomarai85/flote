@@ -8,9 +8,11 @@
 
 # Flote
 
+**[Flote をダウンロード（無料・Mac 用）](https://github.com/tomarai85/flote/releases/latest/download/Flote.dmg)** · Apple Silicon 搭載の Mac、macOS 14 以降
+
 [![License: FSL-1.1-ALv2](https://img.shields.io/badge/license-FSL--1.1--ALv2-blue.svg)](./LICENSE.md)
 [![Platform: macOS](https://img.shields.io/badge/platform-macOS%2014%2B-lightgrey.svg)](https://flote-app.vercel.app)
-[![Status: trial](https://img.shields.io/badge/status-14--day%20free%20trial-2dd4bf.svg)](https://flote-app.vercel.app)
+[![Price: free](https://img.shields.io/badge/price-free-2dd4bf.svg)](https://flote-app.vercel.app)
 [![A Direct product](https://img.shields.io/badge/-a%20Direct%20product-0a0a0f.svg)](https://direct-homepage.vercel.app)
 
 > **走り書きが、勝手に整理される。**
@@ -18,11 +20,10 @@
 > Option+Space で付箋が浮かぶ。思いついたことをそのまま書く。Organize ボタンを 1 回押す。AI がタイトル・要点・チェックリストに変換する。それだけ。
 
 - 公開リポジトリ: https://github.com/tomarai85/flote
-- 公式 LP: https://flote-app.vercel.app (= 詳細 install 手順 + Roadmap)
+- 公式 LP: https://flote-app.vercel.app
 - 親 brand: [a Direct product](https://direct-homepage.vercel.app)
 - License: [FSL-1.1-ALv2](./LICENSE.md) (= 2 年後 Apache 2.0 化)
 - Security: [脆弱性の報告は SECURITY.md](./SECURITY.md)
-- Status: **14日無料トライアル → $9 買い切り**(サブスクなし・カード登録不要)/ macOS 14 (Sonoma) 以降 / Apple Silicon
 
 
 ---
@@ -47,33 +48,20 @@ Flote はその穴を埋めるために作っている。
 
 ---
 
-## Install / Quick Start
+## Mac で試す
 
-### macOS
+1. [Flote.dmg をダウンロード](https://github.com/tomarai85/flote/releases/latest/download/Flote.dmg)して開き、Flote を「アプリケーション」にドラッグします。
+2. 「アプリケーション」から Flote を起動し、初期設定を済ませます。
+3. エディタで作業中に `Option + Space` を押し、付箋に「テストが終わったら PR に返信」と書いてみてください。
+4. 付箋の上向きの山形アイコン（「しまう」）をクリックして作業に戻ります。初期設定では、画面上端中央の小さな島をクリックすると、しまった付箋を選べます。
 
-公式 LP からダウンロードするのが最短:
+ここまではアカウントも AI も不要です。配布版は Developer ID で署名し、Apple の公証を受けています。[最新版の変更点](https://github.com/tomarai85/flote/releases/latest)
 
-→ https://flote-website.vercel.app
+Flote は無料で、利用期限も定期購入もありません。AI で付箋を整理する場合は、macOS 26 以降の対応機種で Apple Foundation Models を使うか、Qwen 2.5（880 MB）を一度ダウンロードすると、オフラインでも利用できます。設定で Claude または Gemini の API キーを追加することもできます。
 
-直接ダウンロード (= 署名済み・公証済み dmg、 GitHub Releases):
+更新には [Sparkle](https://sparkle-project.org) を使っています。メニューバーの Flote からアップデートを確認できます。
 
-→ https://github.com/tomarai85/flote/releases/latest/download/Flote.dmg
-
-1. dmg を開く
-2. Flote を Applications へドラッグ
-3. 起動 (= Apple Developer ID 署名 + Notarization 済みのため、 警告なしでそのまま開ける)
-
-初回起動後:
-
-1. メニューバーに **Flote** アイコンが出る
-2. `Option + Space` で付箋が浮かぶ
-3. 何か書く → Organize ボタンで AI 整理
-
-AI Organize は追加インストール不要: Apple Intelligence 対応 Mac (= macOS 26 以降) では オンデバイスの Apple Foundation Models が既定で動く。 非対応の Mac では 内蔵ローカルモデル (Qwen 2.5, 4-bit MLX, Apple Silicon 用, 約 880MB) が初回のみ自動ダウンロードされ、 以降はオフラインで動く。 長文や込み入った整理をクラウドで処理したい場合は、 Settings から Claude または Gemini の API key を任意で追加できる。
-
-アップデート: アプリ内蔵の [Sparkle](https://sparkle-project.org) が自動でチェックする (= メニューバー Flote → Check for Updates で手動確認も可能)。
-
-### Build from source
+### ソースからビルドする
 
 ```
 cd apps/macos
@@ -96,7 +84,7 @@ open Flote.xcodeproj   # Xcode 16+ / Swift 5.10+
 | **カスタムショートカット** | 新規ノート / Groups 表示 / Archive のキーバインドを変更可能 |
 | **データは Mac の中だけ** | メモは全てローカルに AES-256-GCM で暗号化保存。 テレメトリなし。 クラウド AI (Claude/Gemini) を使う時だけ通信が発生 (= オンデバイス AI 使用時は完全オフライン) |
 
-詳しい使い方は LP の Before/After セクション参照: https://flote-website.vercel.app
+[公式サイトで使い方を見る](https://flote-app.vercel.app)
 
 ---
 
@@ -178,7 +166,7 @@ Phase 1 期間中は **Issue 受付のみ**:
 
 ## Links
 
-- LP: https://flote-website.vercel.app
+- LP: https://flote-app.vercel.app
 - Direct (= parent): https://direct-homepage.vercel.app
 - Author: Tomonori Arai (= 荒井 知憲) -- @TomArai85 on X (= 個人 brand)
 - License: [FSL-1.1-ALv2](./LICENSE.md)
