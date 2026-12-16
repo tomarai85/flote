@@ -8,6 +8,8 @@
 
 # Flote
 
+**[Download Flote for Mac (free)](https://github.com/tomarai85/flote/releases/latest/download/Flote.dmg)** · Apple silicon · macOS 14 or later
+
 [![License: FSL-1.1-ALv2](https://img.shields.io/badge/license-FSL--1.1--ALv2-blue.svg)](./LICENSE.md)
 [![Platform: macOS](https://img.shields.io/badge/platform-macOS%2014%2B-lightgrey.svg)](https://flote-app.vercel.app)
 [![Price: free](https://img.shields.io/badge/price-free-2dd4bf.svg)](https://flote-app.vercel.app)
@@ -18,11 +20,10 @@
 > Press Option+Space and a sticky note floats up. Write down whatever you were thinking, as-is. Press the Organize button once. AI turns it into a title, key points, and a checklist. That's the whole thing.
 
 - Public repository: https://github.com/tomarai85/flote
-- Official site: https://flote-app.vercel.app (= full install steps + roadmap)
+- Official site: https://flote-app.vercel.app
 - Parent brand: [a Direct product](https://direct-homepage.vercel.app)
 - License: [FSL-1.1-ALv2](./LICENSE.md) (= converts to Apache 2.0 after 2 years)
 - Security: [report vulnerabilities via SECURITY.md](./SECURITY.md)
-- Status: **Free** (no trial limit, no purchase, no subscription) / macOS 14 (Sonoma) or later / Apple Silicon
 
 
 ---
@@ -47,31 +48,18 @@ An organized notebook, for people who can't organize.
 
 ---
 
-## Install / Quick Start
+## Try it on your Mac
 
-### macOS
+1. [Download Flote.dmg](https://github.com/tomarai85/flote/releases/latest/download/Flote.dmg), open it, and drag Flote to Applications.
+2. Launch Flote from Applications and finish setup.
+3. In your editor, press `Option + Space` and type “Reply to the PR after the tests finish.”
+4. Click the up chevron (**Stow**) and get back to work. With the default settings, click the small island at the top center of your screen to find the note again.
 
-The fastest path is the official site:
+You can try this without an account or AI. The download is signed with Developer ID and notarized by Apple. [Release notes](https://github.com/tomarai85/flote/releases/latest)
 
-→ https://flote-website.vercel.app
+Flote is free with no time limit or subscription. To organize notes with AI, you can use Apple Foundation Models on supported Macs with macOS 26 or later, download the local Qwen 2.5 model once (880 MB), or add a Claude or Gemini API key in Settings. Both on-device options work offline.
 
-Direct download (= signed + notarized dmg, GitHub Releases):
-
-→ https://github.com/tomarai85/flote/releases/latest/download/Flote.dmg
-
-1. Open the dmg
-2. Drag Flote into Applications
-3. Launch it (= Apple Developer ID signed + notarized, so it opens with no warning)
-
-After first launch:
-
-1. A **Flote** icon appears in the menu bar
-2. Press `Option + Space` to float a sticky note
-3. Write something, then hit Organize for AI structuring
-
-AI Organize needs no separate install: on Apple Intelligence-capable Macs (= macOS 26+), on-device Apple Foundation Models runs by default. On Macs without it, a bundled local model (Qwen 2.5, 4-bit MLX, Apple Silicon only, ~880MB) downloads once on first use and runs offline after that. For longer or more involved notes, you can optionally add a Claude or Gemini API key in Settings to route through the cloud.
-
-Updates: the built-in [Sparkle](https://sparkle-project.org) framework checks automatically (= or check manually via menu bar Flote → Check for Updates).
+For updates, choose **Check for Updates** in the Flote menu. Flote uses [Sparkle](https://sparkle-project.org) to check for updates.
 
 ### Build from source
 
@@ -96,7 +84,7 @@ Press `Cmd + R` to run. Dev builds that use an API key go through the Settings U
 | **Custom shortcuts** | Rebind the keys for New Note / Show Groups / Archive |
 | **Data stays on your Mac** | Notes are stored locally, encrypted with AES-256-GCM. No telemetry. Network traffic only happens if you use cloud AI (Claude/Gemini) (= fully offline when using on-device AI) |
 
-See the Before/After section on the site for detailed usage: https://flote-website.vercel.app
+[See how Flote works](https://flote-app.vercel.app)
 
 ---
 
@@ -178,7 +166,7 @@ For urgent security reports, contact directly rather than filing an Issue.
 
 ## Links
 
-- Site: https://flote-website.vercel.app
+- Site: https://flote-app.vercel.app
 - Direct (= parent): https://direct-homepage.vercel.app
 - Author: Tomonori Arai (= 荒井 知憲) -- @TomArai85 on X (= personal brand)
 - License: [FSL-1.1-ALv2](./LICENSE.md)
