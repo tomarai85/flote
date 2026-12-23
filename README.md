@@ -1,90 +1,44 @@
-<p align="center">
-  <a href="https://flote-app.vercel.app">
-    <img src="./website/og-image.svg" alt="Flote — Scribbles, auto-organized" width="640">
-  </a>
-</p>
-
 <p align="center"><strong>English</strong> &nbsp;|&nbsp; <a href="./README.ja.md">日本語</a></p>
 
 # Flote
 
-**[Download Flote for Mac (free)](https://github.com/tomarai85/flote/releases/latest/download/Flote.dmg)** · Apple silicon · macOS 14 or later
+A floating sticky note for Mac that turns your scribbles into a checklist, and shows you the line you were on after an interruption.
 
-[![License: FSL-1.1-ALv2](https://img.shields.io/badge/license-FSL--1.1--ALv2-blue.svg)](./LICENSE.md)
-[![Platform: macOS](https://img.shields.io/badge/platform-macOS%2014%2B-lightgrey.svg)](https://flote-app.vercel.app)
-[![Price: free](https://img.shields.io/badge/price-free-2dd4bf.svg)](https://flote-app.vercel.app)
-[![A Direct product](https://img.shields.io/badge/-a%20Direct%20product-0a0a0f.svg)](https://direct-homepage.vercel.app)
+**[Download Flote for Mac (free)](https://github.com/tomarai85/flote/releases/latest/download/Flote.dmg)** · Apple silicon · macOS 14 or later · no account · signed and notarized by Apple
 
-> **Scribbles, auto-organized.**
->
-> Press Option+Space and a sticky note floats up. Write down whatever you were thinking, as-is. Press the Organize button once. AI turns it into a title, key points, and a checklist. That's the whole thing.
+![A Flote note before and after Organize: six loose lines become a title, two points and three checklist items](./docs/organize.png)
 
-- Public repository: https://github.com/tomarai85/flote
-- Official site: https://flote-app.vercel.app
-- Parent brand: [a Direct product](https://direct-homepage.vercel.app)
-- License: [FSL-1.1-ALv2](./LICENSE.md) (= converts to Apache 2.0 after 2 years)
-- Security: [report vulnerabilities via SECURITY.md](./SECURITY.md)
+- **Write.** Option+Space opens a note over any app, full-screen apps included.
+- **Organize.** One click sorts what you typed into a title, points and checkboxes. One more click brings back your original text.
+- **Pick up where you left off.** Tuck a note away when you get interrupted. Later it shows the line you were on at the edge of the screen. Click it and keep writing.
 
+![A small Flote card at the edge of the screen showing the next line to write](./docs/resume.png)
 
----
-
-## Why Flote
-
-Most note apps are built for people who are good at organizing.
-Notion, Obsidian, Apple Notes — all of them assume you can design tags, draw hierarchies, and link things together.
-
-Not everyone is that person.
-**Some of us just want to get a thought down somewhere before it evaporates. Organizing can wait (= really, we don't want to think about it at all).**
-Until now, there hasn't been a notes app built for that person.
-
-Flote exists to fill that gap.
-
-- Launches in 2 seconds (resident app); Option+Space floats a 160px sticky note onto your desktop
-- The Organize button lets AI structure your scribble (title / key points / action list)
-- Notes are stored only on your Mac, encrypted at rest with AES-256-GCM, never sent to the cloud (= on-device AI is the default; the only network traffic happens if you opt into Claude or Gemini). No telemetry, no analytics SDK
-- Native SwiftUI + AppKit. Not Electron
-
-An organized notebook, for people who can't organize.
-
----
-
-## Try it on your Mac
+## Try it
 
 1. [Download Flote.dmg](https://github.com/tomarai85/flote/releases/latest/download/Flote.dmg), open it, and drag Flote to Applications.
-2. Launch Flote from Applications and finish setup.
-3. In your editor, press `Option + Space` and type “Reply to the PR after the tests finish.”
-4. Click the up chevron (**Stow**) and get back to work. With the default settings, click the small island at the top center of your screen to find the note again.
+2. Launch Flote and go through the short setup.
+3. Press the wand on the sample note to see what Organize does.
+4. Press `Option + Space`, write a line, then choose **Remind me where I left off** from the note's "…" menu and go back to work.
 
-You can try this without an account or AI. The download is signed with Developer ID and notarized by Apple. [Release notes](https://github.com/tomarai85/flote/releases/latest)
+To find a note you put away, click the round dot on the screen for a list of all your notes. To update, choose **Check for Updates…** from the Flote menu bar icon. [Release notes](https://github.com/tomarai85/flote/releases/latest)
 
-Flote is free with no time limit or subscription. To organize notes with AI, you can use Apple Foundation Models on supported Macs with macOS 26 or later, download the local Qwen 2.5 model once (880 MB), or add a Claude or Gemini API key in Settings. Both on-device options work offline.
+## AI and your notes
 
-For updates, choose **Check for Updates** in the Flote menu. Flote uses [Sparkle](https://sparkle-project.org) to check for updates.
+Notes are stored on your Mac, encrypted with AES-256-GCM. There is no telemetry.
 
-### Build from source
+Organize works on every supported Mac, even without an AI model. With one, it is better at telling tasks from other lines. You can use Apple Intelligence (macOS 26 or later, on supported Macs) or a local model you download once (880 MB). Both run on your Mac. You can also add a Claude key or an OpenAI-compatible service in Settings; the text of a note you organize may then be sent to that service.
+
+Deleted notes can be restored for 30 days.
+
+## Build from source
 
 ```
 cd apps/macos
-open Flote.xcodeproj   # Xcode 16+ / Swift 5.10+
+open Flote.xcodeproj
 ```
 
-Press `Cmd + R` to run. Dev builds that use an API key go through the Settings UI into Keychain storage (= the old `DevSecrets.swift` fallback is gitignored and not part of the public repo).
-
----
-
-## Features
-
-| Feature | Description |
-|---|---|
-| **Resident + floating sticky note** | Menu-bar resident; `Option+Space` floats a 160px sticky note over any app |
-| **AI Organize** | One button turns a scribble into a title / key points / checkbox action list. On-device AI (Apple Foundation Models / bundled local model) by default; optionally switch to Claude / Gemini API |
-| **Learning classifier** | The more you use it, the more Flote learns your classification patterns and auto-sorts notes into Groups |
-| **Inbox batch classify** | Sort a whole backlog of unclassified notes with one button, emptying the Inbox |
-| **Undo** | Don't like the Organize result? `Cmd+Z` reverts to the scribble |
-| **Custom shortcuts** | Rebind the keys for New Note / Show Groups / Archive |
-| **Data stays on your Mac** | Notes are stored locally, encrypted with AES-256-GCM. No telemetry. Network traffic only happens if you use cloud AI (Claude/Gemini) (= fully offline when using on-device AI) |
-
-[See how Flote works](https://flote-app.vercel.app)
+Press `Cmd + R` to run. The source here is from version 1.0.5 and is older than the current download.
 
 ---
 
@@ -132,11 +86,6 @@ Full details in [LICENSE.md](./LICENSE.md). "FSL-1.1-ALv2" is synonymous with "F
 ### Phase 3+
 - Settings sync (= across multiple Macs / Mac+Windows)
 - iOS exploration (= after Helix iOS's delivery path is settled)
-
-### A note on discoverability
-- The site currently opts out of search indexing via `robots.txt` + `X-Robots-Tag: noindex` (= `website/vercel.json`)
-- This is a deliberate Phase 1 stance: not ready for the site to be found via AI search / Google yet — word of mouth inside the Mac dev community first
-- Opening up discoverability is a separate Phase 2 decision (= likely to land around the same time as the ¥300 pricing decision above)
 
 ---
 
