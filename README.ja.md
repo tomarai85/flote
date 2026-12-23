@@ -1,90 +1,44 @@
-<p align="center">
-  <a href="https://flote-app.vercel.app">
-    <img src="./website/og-image.svg" alt="Flote — 走り書きが、勝手に整理される" width="640">
-  </a>
-</p>
-
 <p align="center"><a href="./README.md">English</a> &nbsp;|&nbsp; <strong>日本語</strong></p>
 
 # Flote
 
-**[Flote をダウンロード（無料・Mac 用）](https://github.com/tomarai85/flote/releases/latest/download/Flote.dmg)** · Apple Silicon 搭載の Mac、macOS 14 以降
+走り書きをチェックリストに整え、中断のあとに「書いていた一行」を示す、Mac の浮かぶ付箋です。
 
-[![License: FSL-1.1-ALv2](https://img.shields.io/badge/license-FSL--1.1--ALv2-blue.svg)](./LICENSE.md)
-[![Platform: macOS](https://img.shields.io/badge/platform-macOS%2014%2B-lightgrey.svg)](https://flote-app.vercel.app)
-[![Price: free](https://img.shields.io/badge/price-free-2dd4bf.svg)](https://flote-app.vercel.app)
-[![A Direct product](https://img.shields.io/badge/-a%20Direct%20product-0a0a0f.svg)](https://direct-homepage.vercel.app)
+**[Flote をダウンロード（無料・Mac 用）](https://github.com/tomarai85/flote/releases/latest/download/Flote.dmg)** · Apple Silicon 搭載の Mac · macOS 14 以降 · アカウント不要 · Apple の公証済み
 
-> **走り書きが、勝手に整理される。**
->
-> Option+Space で付箋が浮かぶ。思いついたことをそのまま書く。Organize ボタンを 1 回押す。AI がタイトル・要点・チェックリストに変換する。それだけ。
+![「整理」の前と後。6 行の走り書きが、見出し、要点 2 つ、チェックリスト 3 つになっている](./docs/organize.png)
 
-- 公開リポジトリ: https://github.com/tomarai85/flote
-- 公式 LP: https://flote-app.vercel.app
-- 親 brand: [a Direct product](https://direct-homepage.vercel.app)
-- License: [FSL-1.1-ALv2](./LICENSE.md) (= 2 年後 Apache 2.0 化)
-- Security: [脆弱性の報告は SECURITY.md](./SECURITY.md)
+- **書く**: Option+Space で、どのアプリの上にも付箋が出ます。全画面のアプリの上にも出ます。
+- **整理する**: 1 回押すと、書いたものが見出し・要点・チェックリストになります。もう 1 回押すと元の文章に戻ります。
+- **続きから始める**: 中断するときに付箋をしまうと、あとで書いていた一行を画面の端に示します。クリックすると、その行から書けます。
 
+![画面の端に出る小さなカード。次に書く一行を示している](./docs/resume.png)
 
----
-
-## Why Flote
-
-普通のメモアプリは「整理する力がある人」向けに作られている。
-Notion / Obsidian / Apple Notes — どれも、 タグを設計し、 階層を引き、 リンクを張る能力が前提。
-
-そうじゃない人もいる。
-**思いついたことが頭から蒸発する前に、 とりあえずどこかに書いておきたい。 整理はあとで考えたい (= 本当は考えたくない)。**
-そういう人のためのメモ帳が、 これまでなかった。
-
-Flote はその穴を埋めるために作っている。
-
-- 起動 2 秒 (= 常駐)、 Option+Space で 160px の付箋がデスクトップに浮く
-- 走り書きを Organize ボタンで AI が構造化 (= タイトル / 要点 / アクションリスト)
-- メモは Mac の中だけに AES-256-GCM で暗号化保存。 クラウドに送らない (= 既定はオンデバイス AI、 Claude / Gemini を任意設定した時だけ通信が発生)。 テレメトリ・分析 SDK は不使用
-- SwiftUI + AppKit ネイティブ。 Electron じゃない
-
-「整理できない自分」 のための、 整理されたメモ帳。
-
----
-
-## Mac で試す
+## 試す
 
 1. [Flote.dmg をダウンロード](https://github.com/tomarai85/flote/releases/latest/download/Flote.dmg)して開き、Flote を「アプリケーション」にドラッグします。
-2. 「アプリケーション」から Flote を起動し、初期設定を済ませます。
-3. エディタで作業中に `Option + Space` を押し、付箋に「テストが終わったら PR に返信」と書いてみてください。
-4. 付箋の上向きの山形アイコン（「しまう」）をクリックして作業に戻ります。初期設定では、画面上端中央の小さな島をクリックすると、しまった付箋を選べます。
+2. Flote を起動し、短い案内を進めます。
+3. 見本の付箋で杖のボタンを押すと、「整理」の動きが分かります。
+4. `Option + Space` を押して一行書き、付箋の「…」メニューから「続きを知らせる」を選んで、作業に戻ります。
 
-ここまではアカウントも AI も不要です。配布版は Developer ID で署名し、Apple の公証を受けています。[最新版の変更点](https://github.com/tomarai85/flote/releases/latest)
+しまった付箋は、画面の丸を押すと一覧から開けます。更新は、メニューバーの Flote アイコンから「アップデートを確認…」を選びます。[最新版の変更点](https://github.com/tomarai85/flote/releases/latest)
 
-Flote は無料で、利用期限も定期購入もありません。AI で付箋を整理する場合は、macOS 26 以降の対応機種で Apple Foundation Models を使うか、Qwen 2.5（880 MB）を一度ダウンロードすると、オフラインでも利用できます。設定で Claude または Gemini の API キーを追加することもできます。
+## AI とメモの扱い
 
-更新には [Sparkle](https://sparkle-project.org) を使っています。メニューバーの Flote からアップデートを確認できます。
+メモは Mac の中に AES-256-GCM で暗号化して保存します。利用状況の収集はしていません。
 
-### ソースからビルドする
+「整理」は、対応する Mac なら AI のモデルがなくても使えます。モデルがあると、用事とそれ以外の行をより正しく見分けます。使えるのは、Apple Intelligence（macOS 26 以降の対応機種）か、一度だけダウンロードするローカルモデル（880 MB）です。どちらも Mac の中で動きます。設定で Claude のキーや OpenAI 互換のサービスを追加することもできます。その場合は、整理する付箋の本文がその送り先へ送られることがあります。
+
+削除したメモは 30 日間、元に戻せます。
+
+## ソースからビルドする
 
 ```
 cd apps/macos
-open Flote.xcodeproj   # Xcode 16+ / Swift 5.10+
+open Flote.xcodeproj
 ```
 
-`Cmd + R` で起動。 API key を使う dev build は Settings UI 経由で Keychain 保存 (= 旧 DevSecrets.swift fallback は `.gitignore` 済、 公開リポには含まれない)。
-
----
-
-## Features
-
-| 機能 | 説明 |
-|---|---|
-| **常駐 + 浮遊付箋** | メニューバー常駐、 `Option+Space` で 160px の付箋がどのアプリの上にも浮かぶ |
-| **AI Organize** | 走り書きをタイトル / 要点 / チェックボックス付きアクションリストに 1 ボタンで変換。 既定はオンデバイス AI (Apple Foundation Models / 内蔵ローカルモデル)、 任意で Claude / Gemini API に切り替え可 |
-| **学習型分類** | 使うほど Flote があなたの分類パターンを学習。 Group へ自動振り分け |
-| **Inbox 一括分類** | 溜まった未分類メモを 1 ボタンで AI 分類、 Inbox を空にできる |
-| **Undo 対応** | Organize の結果が気に入らなければ `Cmd+Z` で走り書きに戻る |
-| **カスタムショートカット** | 新規ノート / Groups 表示 / Archive のキーバインドを変更可能 |
-| **データは Mac の中だけ** | メモは全てローカルに AES-256-GCM で暗号化保存。 テレメトリなし。 クラウド AI (Claude/Gemini) を使う時だけ通信が発生 (= オンデバイス AI 使用時は完全オフライン) |
-
-[公式サイトで使い方を見る](https://flote-app.vercel.app)
+`Cmd + R` で起動します。ここにあるソースは 1.0.5 のもので、配布中の版より古いものです。
 
 ---
 
@@ -132,11 +86,6 @@ Flote は **Source-available** で公開している:
 ### Phase 3 以降
 - 設定同期 (= Mac 複数台 / Mac+Windows)
 - iOS 版検討 (= Helix iOS の delivery path 共有後)
-
-### 公開戦略についての注記
-- 現在 LP は `robots.txt` + `X-Robots-Tag: noindex` で検索 engine から非公開化している (= `website/vercel.json`)
-- これは「LP を AI 検索や Google で見つけられる level までは brand 化したくない、 Mac dev community 内の口コミ伝播から始めたい」 という Phase 1 stance
-- Phase 2 で「discoverability を開ける」 判断を別途行う (= roadmap 上 上記 ¥300 化 timing と同期する可能性が高い)
 
 ---
 
