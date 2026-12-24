@@ -13,7 +13,7 @@ body:
     attributes:
       label: What problem should this solve
       description: Describe what is getting in your way, before the feature itself
-      placeholder: "After writing a lot of notes in Flote, going back to find an old one is..."
+      placeholder: "After writing a lot of notes in Leftline, going back to find an old one is..."
     validations:
       required: true
 
@@ -28,7 +28,7 @@ body:
     attributes:
       label: What you tried instead
       description: Other tools, other workflows, other hotkeys
-      placeholder: "Grepping with Spotlight, but I could not find where Flote stores its notes"
+      placeholder: "Grepping with Spotlight, but I could not find where Leftline stores its notes"
 
   - type: dropdown
     id: priority
@@ -37,7 +37,7 @@ body:
       options:
         - "Nice to have"
         - "I would use it daily"
-        - "Without it I would stop using Flote"
+        - "Without it I would stop using Leftline"
     validations:
       required: true
 
@@ -45,6 +45,6 @@ body:
     attributes:
       value: |
         ---
-        **Note**: Flote's scope is deliberately narrow -- personal notes for people who
+        **Note**: Leftline's scope is deliberately narrow -- personal notes for people who
         are bad at organizing. Sharing, syncing and collaboration features are treated as
-        seeds for separate products and may never land in Flote itself.
+        seeds for separate products and may never land in Leftline itself.

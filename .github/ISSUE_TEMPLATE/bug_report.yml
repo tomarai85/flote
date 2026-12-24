@@ -1,5 +1,5 @@
 name: Bug Report
-description: Flote does not behave as expected -- a warning, a crash, anything wrong
+description: Leftline does not behave as expected -- a warning, a crash, anything wrong
 title: "[Bug] "
 labels: ["bug"]
 body:
@@ -29,7 +29,7 @@ body:
   - type: input
     id: flote_version
     attributes:
-      label: Flote version
+      label: Leftline version
       description: Menu bar icon > About, or the date you downloaded the zip
       placeholder: "v0.1.0 / downloaded 2026-05-27"
 
@@ -66,5 +66,5 @@ body:
     id: logs
     attributes:
       label: Logs or screenshots (optional)
-      description: Flote lines from Console.app, or a screenshot, if you have them
+      description: Leftline lines from Console.app, or a screenshot, if you have them
       render: text

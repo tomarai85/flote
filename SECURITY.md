@@ -2,7 +2,7 @@
 
 ## Supported Versions
 
-Flote is in beta. Only the `main` branch is supported today; an LTS policy will be
+Leftline is in beta. Only the `main` branch is supported today; an LTS policy will be
 defined after the first stable release.
 
 | Version | Supported |
@@ -17,7 +17,7 @@ one of the private channels below.
 
 ### Option 1: GitHub Private Vulnerability Reporting (preferred)
 
-1. Open this repository's [Security tab](https://github.com/tomarai85/flote/security)
+1. Open this repository's [Security tab](https://github.com/tomarai85/leftline/security)
 2. Click "Report a vulnerability"
 3. Include steps to reproduce, the blast radius, and a suggested fix if you have one
 
@@ -25,7 +25,7 @@ This keeps everything private until a fix is live.
 
 ### Option 2: Without a GitHub account
 
-Reach the maintainer through the website: https://flote-app.vercel.app
+Reach the maintainer through the website: https://leftline.vercel.app
 
 ### What to expect
 
@@ -37,7 +37,7 @@ Reach the maintainer through the website: https://flote-app.vercel.app
 ## Out of scope
 
 - macOS Gatekeeper and notarization warnings -- known, and documented in the
-  [website FAQ](https://flote-app.vercel.app#download)
+  [website FAQ](https://leftline.vercel.app#download)
 - Vulnerabilities in Ollama itself when used for AI Organize -- report those to the
   Ollama project
 - The website (served by Vercel) is not the primary source, but serious reports are

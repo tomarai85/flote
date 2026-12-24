@@ -1,6 +1,6 @@
-# Contributing to Flote
+# Contributing to Leftline
 
-Thanks for the interest. Flote is a solo-built, source-available product, and its
+Thanks for the interest. Leftline is a solo-built, source-available product, and its
 contribution policy is unusual enough that it is worth reading first.
 
 ## TL;DR
@@ -13,7 +13,7 @@ contribution policy is unusual enough that it is worth reading first.
 
 ## Why are PRs closed?
 
-Flote ships under [FSL-1.1-ALv2](./LICENSE.md), the Functional Source License:
+Leftline ships under [FSL-1.1-ALv2](./LICENSE.md), the Functional Source License:
 
 - Commercial forks -- selling the same product -- are prohibited for two years.
 - On 2028-05-27 the licence converts to Apache 2.0 automatically, and community
@@ -45,7 +45,7 @@ See [SECURITY.md](./SECURITY.md). Private Vulnerability Reporting is enabled.
 
 ## What you cannot do
 
-- **Commercial redistribution** -- forking Flote and selling it, or hosting it as a
+- **Commercial redistribution** -- forking Leftline and selling it, or hosting it as a
   paid service -- is prohibited for two years.
 - **Sending pull requests**, for the licence reason above.
 
