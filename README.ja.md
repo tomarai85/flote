@@ -1,10 +1,10 @@
 <p align="center"><a href="./README.md">English</a> &nbsp;|&nbsp; <strong>日本語</strong></p>
 
-# Flote
+# Leftline（旧 Flote）
 
 走り書きをチェックリストに整え、中断のあとに「書いていた一行」を示す、Mac の浮かぶ付箋です。
 
-**[Flote をダウンロード（無料・Mac 用）](https://github.com/tomarai85/flote/releases/latest/download/Flote.dmg)** · Apple Silicon 搭載の Mac · macOS 14 以降 · アカウント不要 · Apple の公証済み
+**[Leftline をダウンロード（無料・Mac 用）](https://github.com/tomarai85/leftline/releases/latest/download/Leftline.dmg)** · Apple Silicon 搭載の Mac · macOS 14 以降 · アカウント不要 · Apple の公証済み
 
 ![「整理」の前と後。6 行の走り書きが、見出し、要点 2 つ、チェックリスト 3 つになっている](./docs/organize.png)
 
@@ -16,12 +16,12 @@
 
 ## 試す
 
-1. [Flote.dmg をダウンロード](https://github.com/tomarai85/flote/releases/latest/download/Flote.dmg)して開き、Flote を「アプリケーション」にドラッグします。
-2. Flote を起動し、短い案内を進めます。
+1. [Leftline.dmg をダウンロード](https://github.com/tomarai85/leftline/releases/latest/download/Leftline.dmg)して開き、Leftline を「アプリケーション」にドラッグします。
+2. Leftline を起動し、短い案内を進めます。
 3. 見本の付箋で杖のボタンを押すと、「整理」の動きが分かります。
 4. `Option + Space` を押して一行書き、付箋の「…」メニューから「続きを知らせる」を選んで、作業に戻ります。
 
-しまった付箋は、画面の丸を押すと一覧から開けます。更新は、メニューバーの Flote アイコンから「アップデートを確認…」を選びます。[最新版の変更点](https://github.com/tomarai85/flote/releases/latest)
+しまった付箋は、画面の丸を押すと一覧から開けます。更新は、メニューバーの Leftline アイコンから「アップデートを確認…」を選びます。[最新版の変更点](https://github.com/tomarai85/leftline/releases/latest)
 
 ## AI とメモの扱い
 
@@ -44,7 +44,7 @@ open Flote.xcodeproj
 
 ## License -- FSL-1.1-ALv2
 
-Flote は **Source-available** で公開している:
+Leftline は **Source-available** で公開している:
 
 - **今すぐ可能** (= Permitted Purpose):
   - 個人利用 (= 自分の Mac で end user として使う)
@@ -52,8 +52,8 @@ Flote は **Source-available** で公開している:
   - 非商用の教育 / 研究
   - source code を読む / 改造する / 自分の fork を作る
 - **禁止** (= Competing Use):
-  - Flote を SaaS / 商用 product としてホスティングし、 第三者に提供する
-  - Flote と同等機能を提供する商用 product を作る
+  - Leftline を SaaS / 商用 product としてホスティングし、 第三者に提供する
+  - Leftline と同等機能を提供する商用 product を作る
 - **2 年後** (= 2028-05-27 以降): 自動的に **Apache License 2.0** に切り替わる (= [Functional Source License](https://fsl.software/) の future grant clause)
 
 詳細は [LICENSE.md](./LICENSE.md) を参照。 「FSL-1.1-ALv2」 = 「FSL-1.1-Apache-2.0」 と同義 (= ALv2 = Apache License Version 2.0)。
@@ -79,7 +79,7 @@ Flote は **Source-available** で公開している:
 ### Phase 2 (= 時期未定、 freemium-light 検討)
 - 認知拡大 (= GitHub star / DAU / AI 検索 hit のいずれか) 確認後に 新規 user 対象で ¥300 級 paid 化を検討
 - 既存無料 user の grandfather 設計は Phase 2 で別決定
-- pricing 決定タイミングは「AI 検索で Flote が hit する程度になった頃」 を 1 つの目安に置いている
+- pricing 決定タイミングは「AI 検索で Leftline が hit する程度になった頃」 を 1 つの目安に置いている
 - waitlist email 実配信 (= Loops / ConvertKit / Buttondown 等で検討)
 - Flutter Windows 版 配布
 
@@ -107,7 +107,7 @@ Phase 1 期間中は **Issue 受付のみ**:
 
 ## Acknowledgements
 
-- **Flote is a Direct product.** Direct は 荒井 知憲 (Tomonori Arai) が個人開発で運営する Mac native tool portfolio。 兄弟 product: [Helix](https://direct-homepage.vercel.app) (= privacy-first Chromium fork browser)。
+- **Leftline is a Direct product.** Direct は 荒井 知憲 (Tomonori Arai) が個人開発で運営する Mac native tool portfolio。 兄弟 product: [Helix](https://direct-homepage.vercel.app) (= privacy-first Chromium fork browser)。
 - 走り書きを構造化する AI 処理は 既定でオンデバイス (= Apple の Foundation Models framework、 非対応 Mac では内蔵ローカルモデル Qwen 2.5 / MLX)。 任意で [Claude](https://www.anthropic.com/claude) (Anthropic) / Gemini (Google) の API key を追加すればクラウドでも処理可能
 - アップデート配信は [Sparkle](https://sparkle-project.org) framework
 
@@ -115,7 +115,7 @@ Phase 1 期間中は **Issue 受付のみ**:
 
 ## Links
 
-- LP: https://flote-app.vercel.app
+- LP: https://leftline.vercel.app
 - Direct (= parent): https://direct-homepage.vercel.app
 - Author: Tomonori Arai (= 荒井 知憲) -- @TomArai85 on X (= 個人 brand)
 - License: [FSL-1.1-ALv2](./LICENSE.md)

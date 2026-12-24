@@ -120,8 +120,8 @@ Apache License, Version 2.0 (= http://www.apache.org/licenses/LICENSE-2.0)
 
 You may use the Software for:
 
-- **Personal use** (= running Flote on your own Mac as an end user).
-- **Internal use** (= deploying Flote inside your organization for your own
+- **Personal use** (= running Leftline on your own Mac as an end user).
+- **Internal use** (= deploying Leftline inside your organization for your own
   employees, contractors, or research; not redistributed as a service or
   product to third parties).
 
