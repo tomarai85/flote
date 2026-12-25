@@ -17,11 +17,11 @@ A floating sticky note for Mac that turns your scribbles into a checklist, and s
 ## Try it
 
 1. [Download Leftline.dmg](https://github.com/tomarai85/leftline/releases/latest/download/Leftline.dmg), open it, and drag Leftline to Applications.
-2. Launch Leftline and go through the short setup.
-3. Press the wand on the sample note to see what Organize does.
-4. Press `Option + Space`, write a line, then choose **Remind me where I left off** from the note's "…" menu and go back to work.
+2. Launch Leftline and press Start.
+3. Type a few lines in the note that opens and press **Organize** (the wand).
+4. Press `Option + Space`, write a line, then choose **Put away and remind me where I left off** from the note's "…" menu and go back to work.
 
-To find a note you put away, click the round dot on the screen for a list of all your notes. To update, choose **Check for Updates…** from the Leftline menu bar icon. [Release notes](https://github.com/tomarai85/leftline/releases/latest)
+To find a note you put away, click the glass ribbon on the screen. It lists your notes with what is left to do in each, and you can tick tasks off there. To see them on your iPhone, copy them to Apple Reminders from the note's "…" menu. To update, choose **Check for Updates…** from the Leftline menu bar icon. [Release notes](https://github.com/tomarai85/leftline/releases/latest)
 
 ## AI and your notes
 
